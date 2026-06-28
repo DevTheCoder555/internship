@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav>
+
+        <div class="logo">
+            <a href="index.html">🛍️ ShopEase</a>
+        </div>
+
+        <div class="search">
+
+            <input
+                type="text"
+                id="search"
+                placeholder="Search Products..."
+            >
+
+        </div>
+
+        <div class="menu">
+
+            <a href="index.html">
+                <i class="fa-solid fa-house"></i>
+                Home
+            </a>
+
+            <a href="cart.html">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                Cart
+
+                (<span id="cartCount">0</span>)
+
+            </a>
+
+        </div>
+
+    </nav>
+
+    <!-- ================= PRODUCTS ================= -->
+
+    <div id="container"></div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

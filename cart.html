@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart | ShopEase</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav>
+
+        <div class="logo">
+            <a href="index.html">🛍️ ShopEase</a>
+        </div>
+
+        <div class="menu">
+
+            <a href="index.html">
+                <i class="fa-solid fa-house"></i>
+                Home
+            </a>
+
+            <a href="cart.html">
+                <i class="fa-solid fa-cart-shopping"></i>
+                Cart (<span id="cartCount">0</span>)
+            </a>
+
+        </div>
+
+    </nav>
+
+    <!-- ================= CART ================= -->
+
+    <div id="cartContainer"></div>
+
+    <div class="total">
+        Total : ₹ <span id="totalPrice">0</span>
+    </div>
+
+    <div
+        style="
+        text-align:center;
+        margin:40px;
+    "
+    >
+
+        <a href="index.html">
+            <button>
+                Continue Shopping
+            </button>
+        </a>
+
+        <button
+            id="checkoutBtn"
+            style="
+            background:green;
+            margin-left:20px;
+        "
+        >
+            Checkout
+        </button>
+
+    </div>
+
+    <script src="cart.js"></script>
+
+</body>
+
+</html>
